@@ -121,7 +121,7 @@ nav.menu a:hover,nav.menu a.on{color:var(--c);border-color:var(--c)}
 .proj .cab{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
 .proj .cab p{color:var(--mut);font-size:13.5px;max-width:42ch;margin-top:10px}
 .proj .cab a.v{color:var(--c);font-weight:700;font-size:12.5px;display:flex;gap:8px;align-items:center;white-space:nowrap}
-.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.grade{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:30px}
 .pc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px rgba(11,42,107,.09);border:1px solid var(--line);display:flex;flex-direction:column}
 .pc .im{height:230px;background:#0c1220;overflow:hidden;position:relative}
 .pc .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
@@ -350,10 +350,9 @@ const MENSAGEM = "Oi, Samuel! Vi seu portfólio e queria conversar sobre um proj
 const seta='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 const PROJETOS=[
   {img:"img/p-pedra.jpg",ph:1,nome:"App Pé da Pedra",sub:"Aplicativo para restaurante",d:"Aplicativo para um churrasquinho: o garçom anota os pedidos e o dono acompanha as vendas do dia pelo celular."},
-  {img:"img/p-nazireus.jpg",nome:"Retiro Nazireus",sub:"Site de evento com inscrições",d:"Site de divulgação de um retiro, com visual marcante, datas, informações e botão de inscrição."},
-  {img:"img/p-fichas.jpg",nome:"Ordo Realitas",sub:"Sistema de fichas online",d:"Sistema para jogadores de RPG criarem e acompanharem suas fichas de personagem direto no navegador."},
+  {img:"img/p-radar.jpg",nome:"Radar",sub:"Programa para encontrar clientes",d:"Programa próprio que encontra empresas na região e ajuda a contatar quem mais precisa de site, sistema ou automação."},
   {img:"img/p-isengard.jpg",nome:"Isengard Studio",sub:"Aplicativo para computador",d:"Programa para PC que mostra o desempenho da máquina ao vivo e deixa personalizar a tela da bomba de refrigeração."},
-  {img:"img/p-radar.jpg",nome:"Radar",sub:"Programa para encontrar clientes",d:"Programa próprio que encontra empresas na região e ajuda a contatar quem mais precisa de site, sistema ou automação."}
+  {img:"img/p-nazireus.jpg",nome:"Retiro Nazireus",sub:"Site de evento com inscrições",d:"Site de divulgação de um retiro, com visual marcante, datas, informações e botão de inscrição."}
 ];
 document.getElementById("grade").innerHTML=PROJETOS.map(p=>`<article class="pc rev"><div class="im${p.ph?" ph":""}"><img src="${p.img}" alt="Tela inicial: ${p.nome}" loading="lazy"></div><div class="tx"><b>${p.nome}</b><small>${p.sub}</small><p>${p.d}</p></div></article>`).join("");
 
